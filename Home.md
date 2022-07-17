@@ -3,10 +3,11 @@ Plug and Play interface board to connect the open inverter board to a Gen2 Toyot
 
 # Shopping list
 1) https://en.wikipedia.org/wiki/Toyota_Prius_(XW20)
-2) https://www.ebay.com/sch/i.html?_from=R40&_trksid=p2380057.m570.l1313&_nkw=89981-47220+2831915&_sacat=0
+2) https://www.ebay.com/sch/i.html?_from=R40&_nkw=toyota+prius+1.5+hybrid+hv+control+unit&_sacat=0&_sop=15
 3) https://github.com/hakanrolsson/PriusHVConnector
 4) https://openinverter.org/shop/index.php?route=product/product&product_id=63
-5) Some cables, switches and relays 
+5) connectors 90980-12428, 90980-12429, 90980-12430 and 90980-12431 with 500mm pig tails (try and buy item no 2 toyota prius 1.5 hybrid hv control unit with connectors if possible) 
+6) Some cables, switches and relays 
 
 # Connectors
 
