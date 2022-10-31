@@ -1,6 +1,8 @@
 
 Plug and Play interface board to connect the open inverter board to a Gen2 Toyota Prius without any modifications of the car
 
+![HVConnectorDiagram](https://github.com/hakanrolsson/PriusHVConnector/blob/main/HVConnectorDiagram.jpg)
+
 # Shopping list
 1) https://en.wikipedia.org/wiki/Toyota_Prius_(XW20)
 2) https://www.ebay.com/sch/i.html?_from=R40&_nkw=toyota+prius+1.5+hybrid+hv+control+unit&_sacat=0&_sop=15
