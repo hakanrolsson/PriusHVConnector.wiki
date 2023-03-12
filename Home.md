@@ -89,7 +89,7 @@ Plug and Play interface board to connect the open inverter board to a Gen2 Toyot
 |MSN|20D|M2||Pin#03||
 |MSNG|19D|M2||Pin#02||
 |MCS|32D|M2||Pin#01||
-|MCSG|31D|M2|Pin#02|||
+|MCSG|31D|M2||Pin#02||
 |MMT|18D|M2|18D|||
 |MMTG|28D|M2|28D|||
 |OMT|30D|M2|30D|||
