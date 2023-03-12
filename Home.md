@@ -52,7 +52,7 @@ Plug and Play interface board to connect the open inverter board to a Gen2 Toyot
 |MWU|11B|Inverter||Pin#30||
 |GINV|23B|Inverter|23B|Pin#32||
 |MIVT|19B|Inverter|19B|Pin#26||
-|MSDN|8B|Inverter||||+B1|
+|MSDN|8B|Inverter|||+B1|
 |MFIV|18B|Inverter||Pin#27||
 |OVH|22B|Inverter|22B|||
 |MIVA|30B|Inverter|30B|Pin#22||
@@ -94,8 +94,8 @@ Plug and Play interface board to connect the open inverter board to a Gen2 Toyot
 |MMTG|28D|M2|28D|||
 |OMT|30D|M2|30D|||
 |OMTG|29D|M2|29D|||
-|ASiG|16C|Circuit Breaker Sensor||||
-|AS1|15C|Circuit Breaker Sensor||||
+|ASiG|16C|Circuit Breaker Sensor|16C|||
+|AS1|15C|Circuit Breaker Sensor|15C|||
 |VSX4|30A|Shift Lever Position Sensor|30A|||
 |VCX4|31A|Shift Lever Position Sensor|31A|||
 |VSX3|23A|Shift Lever Position Sensor|23A|||
