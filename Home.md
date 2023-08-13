@@ -15,9 +15,9 @@ Plug and Play interface board to connect the open inverter board to a Gen2 Toyot
 
 | Name | Connector | Description | Hybrid Vehicle Control ECU | openinverter controller ECU | Other |
 |------|-----------|-------------|----------------------------|-----------------------------|-------|  
-|NOOD|24C|Converter|24C|||
+|NOOD|24C|Converter||||
 |VLO|31C|Converter|31C|||
-|MREL|4C|start Inverter, 12v Converter and IGCT to Battery ECU|||6C (+B2) via a switch|
+|MREL|4C|start Inverter, 12v Converter and IGCT to Battery ECU|4C|||
 |SPD1|19A|Combination Meter|19A|||
 |ST2|5A|Power Source Control|5A||| 
 |RDY|28A|Power Source Control|28A|||
@@ -35,10 +35,10 @@ Plug and Play interface board to connect the open inverter board to a Gen2 Toyot
 |GND2|4A|Body Ground|4A|Pin#19||
 |TC|6A|ODB connector|6A|||
 |BATT|6B|Battery|6B|Pin#20|||
-|+B2|6C|12v 20A MREL turns on|6C|||
-|+B1|7C|12v 20A MREL turns on|7C||Power to contactor relays, direction and start button |
+|+B2|6C|12v 20A MREL turns on|6C||Power to contactor relays, direction and start button|
+|+B1|7C|12v 20A MREL turns on|7C|||
 |PPOS|10D|Transmission Control ECU|10D|||
-|CON3|3C|System Main Relay Negative|||+B1|
+|CON3|3C|System Main Relay Negative|||+B2|
 |CON2|2C|System Main Relay Positive|||relay connected to Pin#16 on OI ECU|
 |CON1|1C|System Main Relay Pre Charge|||relay connected to Pin#15 on OI ECU|
 |EP1|27C|Accel Position Sensor|27C|||
@@ -52,7 +52,7 @@ Plug and Play interface board to connect the open inverter board to a Gen2 Toyot
 |MWU|11B|Inverter||Pin#30||
 |GINV|23B|Inverter|23B|Pin#32||
 |MIVT|19B|Inverter|19B|Pin#26||
-|MSDN|8B|Inverter|||+B1|
+|MSDN|8B|Inverter|||+B2|
 |MFIV|18B|Inverter||Pin#27||
 |OVH|22B|Inverter|22B|||
 |MIVA|30B|Inverter|30B|Pin#22||
@@ -78,7 +78,7 @@ Plug and Play interface board to connect the open inverter board to a Gen2 Toyot
 |CT|21C|Inverter|21C|||
 |GCNV|8C|Inverter|8C|||
 |ILK|1B|Inverter Interlock Switch|1B|||
-|GRF|27D|M1|7D|||
+|GRF|27D|M1|27D|||
 |GRFG|26D|M1|26D|||
 |GSN|22D|M1|22D|||
 |GSNG|21D|M1|21D|||
