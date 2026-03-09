@@ -15,10 +15,10 @@ Plug and Play interface board to connect the open inverter board to a Gen2 Toyot
 
 | Name | Connector | Description | Hybrid Vehicle Control ECU | openinverter controller ECU | Other |
 |------|-----------|-------------|----------------------------|-----------------------------|-------|  
-|NOOD|24C|Converter||||
+|NODD|24C|Converter||||
 |VLO|31C|Converter|31C|||
 |MREL|4C|start Inverter, 12v Converter and IGCT to Battery ECU|4C|||
-|SPD1|19A|Combination Meter|19A|||
+|SPDI|19A|Combination Meter|19A|||
 |ST2|5A|Power Source Control|5A||| 
 |RDY|28A|Power Source Control|28A|||
 |STP|3B|Stop Light (Pedal On)|3B|Pin#10||
