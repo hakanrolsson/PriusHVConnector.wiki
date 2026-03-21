@@ -19,7 +19,7 @@ Plug and Play interface board to connect the open inverter board to a Gen2 Toyot
 |VLO|31C|Converter|31C|||Not connected|
 |MREL|4C|start Inverter, 12v Converter and IGCT to Battery ECU|7A|||Connected to 7A IGSW|
 |SPDI|19A|Combination Meter|19A||||
-|ST2|5A|Power Source Control|5A|||| 
+|ST2|5A|Power Source Control|5A|Pin#09||| 
 |RDY|28A|Power Source Control|28A||||
 |STP|3B|Stop Light (Pedal On)|3B|Pin#10|||
 |ST1-|2B|Stop Light (Pedal Off)|2B||||
