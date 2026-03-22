@@ -37,7 +37,7 @@ Plug and Play interface board to connect the open inverter board to a Gen2 Toyot
 |BATT|6B|Battery|6B|Pin#20||||
 |+B2|6C|12v 20A MREL turns on|6C|||Power to contactor relays, direction and start button|
 |+B1|7C|12v 20A MREL turns on|7C||||
-|PPOS|10D|Transmission Control ECU|10D||||
+|PPOS|10D|Transmission Control ECU|10D|Pin#09|||
 |CON3|3C|System Main Relay Negative|||+B2||
 |CON2|2C|System Main Relay Positive||||relay connected to Pin#16 on OI ECU|
 |CON1|1C|System Main Relay Pre Charge||||relay connected to Pin#15 on OI ECU|
