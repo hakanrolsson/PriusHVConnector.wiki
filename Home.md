@@ -98,14 +98,14 @@ Plug and Play interface board to connect the open inverter board to a Gen2 Toyot
 |AS1|15C|Circuit Breaker Sensor|15C||||
 |VSX4|30A|Shift Lever Position Sensor|30A||||
 |VCX4|31A|Shift Lever Position Sensor|31A||||
-|VSX3|23A|Shift Lever Position Sensor|23A||||
-|VCX3|21A|Shift Lever Position Sensor|21A||||
+|VSX3|23A|Shift Lever Position Sensor|23A|Pin#07|||
+|VCX3|21A|Shift Lever Position Sensor|21A|||+B2|
 |VSX2|24A|Shift Lever Position Sensor|24A||||
 |E2X2|14A|Shift Lever Position Sensor|14A||||
 |VCX2|16A|Shift Lever Position Sensor|16A||||
 |VSX1|25A|Shift Lever Position Sensor|25A||||
-|E2X1|15A|Shift Lever Position Sensor|15A||||
-|VCX1|17A|Shift Lever Position Sensor|17A||||
+|E2X1|15A|Shift Lever Position Sensor|15A|||GND2|
+|VCX1|17A|Shift Lever Position Sensor|17A|Pin#08|||
 |ABFS|20A|Airbag Sensory Assembly|20A||||
 |P1|17B|Main Switch (Parking Switch)|17B||||
 |CCS|13A|Combination SW (Cruise Control)|13A||||
