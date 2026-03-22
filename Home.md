@@ -41,8 +41,8 @@ Plug and Play interface board to connect the open inverter board to a Gen2 Toyot
 |CON3|3C|System Main Relay Negative|||+B2||
 |CON2|2C|System Main Relay Positive||||relay connected to Pin#16 on OI ECU|
 |CON1|1C|System Main Relay Pre Charge||||relay connected to Pin#15 on OI ECU|
-|EP1|27C|Accel Position Sensor|27C||||
-|EP2|35C|Accel Position Sensor|35C||||
+|EP1|27C|Accel Position Sensor|27C|||GND2|
+|EP2|35C|Accel Position Sensor|35C|||GND2|
 |VPA2|34C|Accel Position Sensor||Pin#08|||
 |VCP2|33C|Accel Position Sensor||Pin#06|||
 |VPA1|26C|Accel Position Sensor||Pin#07|||
@@ -103,9 +103,9 @@ Plug and Play interface board to connect the open inverter board to a Gen2 Toyot
 |VSX2|24A|Shift Lever Position Sensor|24A||||
 |E2X2|14A|Shift Lever Position Sensor|14A||||
 |VCX2|16A|Shift Lever Position Sensor|16A||||
-|VSX1|25A|Shift Lever Position Sensor|25A||||
+|VSX1|25A|Shift Lever Position Sensor|25A||Pin#08||
 |E2X1|15A|Shift Lever Position Sensor|15A|||GND2|
-|VCX1|17A|Shift Lever Position Sensor|17A|Pin#08|||
+|VCX1|17A|Shift Lever Position Sensor|17A||Pin#06||
 |ABFS|20A|Airbag Sensory Assembly|20A||||
 |P1|17B|Main Switch (Parking Switch)|17B||||
 |CCS|13A|Combination SW (Cruise Control)|13A||||
