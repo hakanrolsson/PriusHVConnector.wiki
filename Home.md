@@ -109,7 +109,7 @@ Plug and Play interface board to connect the open inverter board to a Gen2 Toyot
 |ABFS|20A|Airbag Sensory Assembly|20A||||
 |P1|17B|Main Switch (Parking Switch)|17B||||
 |CCS|13A|Combination SW (Cruise Control)|13A||||
-|WP|5C|AC W/P Relay|5C||Pin#15||
+|WP|5C|AC W/P Relay|5C|Pin#15|||
 |STB|25B|Inverter (AC)|25B||||
 |ET1|24B|Inverter (AC)|24B||||
 |ITE|14C|Inverter (AC)|14C||||
