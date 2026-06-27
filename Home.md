@@ -73,8 +73,8 @@ Plug and Play interface board to connect the open inverter board to a Gen2 Toyot
 |OVL|22C|Inverter|||||
 |FCV|20C|Inverter|||||
 |VL|30C|Inverter|||||
-|CPWM|10C|Inverter||Pin#31||Pin#31 with Connect CPWM to 12V via a 470 Ohm resistor|
-|CSDN|9C|Inverter|||||
+|CPWM|10C|Inverter||Pin#31||Pin#31 with Connect CPWM to 12V via a 470 Ohm resistor (no need if using a 1.4 board)|
+|CSDN|9C|Inverter||||Connected to Pin#16 and via a 470 Ohm resistor to Pin#20 to get 0V or 12V (no need if using a 1.4 board)|
 |CT|21C|Inverter|||||
 |GCNV|8C|Inverter||||GND2|
 |ILK|1B|Inverter Interlock Switch||||TODO|
