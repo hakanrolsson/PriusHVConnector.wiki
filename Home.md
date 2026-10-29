@@ -15,13 +15,13 @@ Plug and Play interface board to connect the open inverter board to a Gen2 Toyot
 
 | Name | Connector | Description | Hybrid Vehicle Control ECU | openinverter controller ECU | openinverter controller VCU | Other |
 |------|-----------|-------------|----------------------------|-----------------------------|-----------------------------|-------|  
-|NODD|24C|Converter||||Connected to CON2 and GND2 with voltage divider resistors to get 0 or 5V|
+|NODD|24C|Converter|||||
 |VLO|31C|Converter|||||
 |MREL|4C|start Inverter, 12v Converter and IGCT to Battery ECU|7A|||Connected to 7A IGSW|
 |SPDI|19A|Combination Meter||||TODO|
 |ST2|5A|Power Source Control|5A|Pin#09|Pin#09|| 
 |RDY|28A|Power Source Control|28A|||TODO|
-|STP|3B|Stop Light (Pedal On)|3B|Pin#10|Pin#10||
+|STP|3B|Stop Light (Pedal On)||Pin#10|Pin#10||
 |ST1-|2B|Stop Light (Pedal Off)|||||
 |IMI|18A|Transponder Key Computer|18A|||TODO|
 |IMO|26A|Transponder Key Computer|26A|||TODO|
@@ -29,10 +29,10 @@ Plug and Play interface board to connect the open inverter board to a Gen2 Toyot
 |EVSW|27A|Ev Switch (Ground)||||TODO|
 |GO|13C|Engine ECU|||||
 |NEO|12C|Engine ECU|||||
-|CANL|9A|Junction Connector|9A|Pin#17|Pin#17||
-|CANH|8A|Junction Connector|8A|Pin#18|Pin#18||
+|CANL|9A|Junction Connector||Pin#17|Pin#17||
+|CANH|8A|Junction Connector||Pin#18|Pin#18||
 |GND1|1A|Body Ground|1A||||
-|GND2|4A|Body Ground|4A|Pin#19|Pin#19|EP1, EP2, Connected to NODD with voltage divider resistors to get 0 or 5V|
+|GND2|4A|Body Ground|4A|Pin#19|Pin#19|EP1, EP2|
 |TC|6A|ODB connector||||TODO|
 |BATT|6B|Battery|6B|||||
 |+B2|6C|12v 20A MREL turns on|6C|Pin#20|Pin#20|Power to contactor relays|
@@ -53,7 +53,7 @@ Plug and Play interface board to connect the open inverter board to a Gen2 Toyot
 |GINV|23B|Inverter||Pin#32|||
 |MIVT|19B|Inverter||Pin#26|||
 |MSDN|8B|Inverter|||+B2|6C|
-|MFIV|18B|Inverter||||12V (Pin#27)|
+|MFIV|18B|Inverter||||+B2|
 |OVH|22B|Inverter|||||
 |MIVA|30B|Inverter||Pin#22|||
 |MIVB|21B|Inverter|||||
@@ -73,8 +73,8 @@ Plug and Play interface board to connect the open inverter board to a Gen2 Toyot
 |OVL|22C|Inverter|||||
 |FCV|20C|Inverter|||||
 |VL|30C|Inverter|||||
-|CPWM|10C|Inverter||Pin#31||Pin#31 with Connect CPWM to 12V via a 470 Ohm resistor (no need if using a 1.4 board)|
-|CSDN|9C|Inverter||||Connected to Pin#16 and via a 470 Ohm resistor to Pin#20 to get 0V or 12V (no need if using a 1.4 board)|
+|CPWM|10C|Inverter||Pin#31||Pin#31 with Connect CPWM to 12V via a 470 Ohm resistor (no need if using a 1.4 board connect directly to pin#31)|
+|CSDN|9C|Inverter||Pin#15(Pin#32 1.4 board)||Connected to Pin#15 and via a 470 Ohm resistor to Pin#20(+B2) to get 0V or 12V (no need if using a 1.4 board connect directly to pin#32)|
 |CT|21C|Inverter|||||
 |GCNV|8C|Inverter||||GND2|
 |ILK|1B|Inverter Interlock Switch||||TODO|
@@ -107,14 +107,14 @@ Plug and Play interface board to connect the open inverter board to a Gen2 Toyot
 |E2X1|15A|Shift Lever Position Sensor|15A||||
 |VCX1|17A|Shift Lever Position Sensor|17A||Pin#06||
 |ABFS|20A|Airbag Sensory Assembly||||TODO|
-|P1|17B|Main Switch (Parking Switch)|17B||||
+|P1|17B|Main Switch (Parking Switch)||Pin#09|Connected to Pin#09 and via a 3.3K Ohm pull up resistor connect to B2+(Pin#20)||
 |CCS|13A|Combination SW (Cruise Control)||||TODO|
 |WP|5C|AC W/P Relay||Pin#15|||
-|STB|25B|Inverter (AC)|||||
-|ET1|24B|Inverter (AC)|||||
-|ITE|14C|Inverter (AC)|||||
-|CLK|17C|Inverter (AC)|||||
-|PCON|9D|Transmission Control ECU|9D||||
+|STB|25B|Inverter (AC)||||TODO|
+|ET1|24B|Inverter (AC)||||TODO|
+|ITE|14C|Inverter (AC)||||TODO|
+|CLK|17C|Inverter (AC)||||TODO|
+|PCON|9D|Transmission Control ECU|||Connected to Pin#31 and via a 470 Ohm resistor to Pin#20(+B2)||
 
 # Links
 https://openinverter.org/forum/viewtopic.php?f=14&t=701&start=80
