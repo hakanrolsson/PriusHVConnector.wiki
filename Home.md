@@ -52,8 +52,8 @@ Plug and Play interface board to connect the open inverter board to a Gen2 Toyot
 |MWU|11B|Inverter||Pin#30|||
 |GINV|23B|Inverter||Pin#32|||
 |MIVT|19B|Inverter||Pin#26|||
-|MSDN|8B|Inverter|||+B2|6C|
-|MFIV|18B|Inverter||||+B2|
+|MSDN|8B|Inverter||||Connected to 6C +B2|
+|MFIV|18B|Inverter||||Connected to 6C +B2|
 |OVH|22B|Inverter|||||
 |MIVA|30B|Inverter||Pin#22|||
 |MIVB|21B|Inverter|||||
