@@ -50,7 +50,7 @@ Plug and Play interface board to connect the open inverter board to a Gen2 Toyot
 |MUU|9B|Inverter||Pin#28|||
 |MVU|10B|Inverter||Pin#29|||
 |MWU|11B|Inverter||Pin#30|||
-|GINV|23B|Inverter||Pin#32|||
+|GINV|23B|Inverter||GND2||On older boards this was pin 32, but pin 32 is CSDN on 1.4 boards|
 |MIVT|19B|Inverter||Pin#26|||
 |MSDN|8B|Inverter||||Connected to 6C +B2|
 |MFIV|18B|Inverter||||Connected to 6C +B2|
@@ -73,8 +73,8 @@ Plug and Play interface board to connect the open inverter board to a Gen2 Toyot
 |OVL|22C|Inverter|||||
 |FCV|20C|Inverter|||||
 |VL|30C|Inverter|||||
-|CPWM|10C|Inverter||Pin#31||Pin#31 with Connect CPWM to 12V via a 470 Ohm resistor (no need if using a 1.4 board connect directly to pin#31)|
-|CSDN|9C|Inverter||Pin#15(Pin#32 1.4 board)||Connected to Pin#15 and via a 470 Ohm resistor to Pin#20(+B2) to get 0V or 12V (no need if using a 1.4 board connect directly to pin#32)|
+|CPWM|10C|Inverter||Pin#31||1.4 board: connect directly to Pin#31. Older boards: also a 470 Ohm resistor to 12V, see [CPWM](CPWM)|
+|CSDN|9C|Inverter||Pin#32||1.4 board: connect directly to Pin#32. Older boards: Pin#15 and via a 470 Ohm resistor to Pin#20(+B2), see [CSDN](CSDN)|
 |CT|21C|Inverter|||||
 |GCNV|8C|Inverter||||GND2|
 |ILK|1B|Inverter Interlock Switch||||TODO|
